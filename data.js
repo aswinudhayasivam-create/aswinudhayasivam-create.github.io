@@ -112,9 +112,7 @@ window.PROFILE = {
   ],
 
   skills: [
-    { k: "Languages", v: "C, C++, Java" },
-    { k: "Basics", v: "HTML, CSS, Python" },
-    { k: "Used in projects", v: "JavaScript, React, Node.js, Express, FastAPI, Tailwind CSS, MySQL, PostgreSQL" },
-    { k: "Also used", v: "Git, GitHub, Vercel, Render" }
+    { k: "Languages", v: "C, C++, Java, Python, JavaScript, HTML, CSS" },
+    { k: "Tools", v: "React, Node.js, Express, FastAPI, Tailwind CSS, MySQL, PostgreSQL, Git, GitHub, Vercel, Render" }
   ]
 };
