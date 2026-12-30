@@ -108,8 +108,7 @@ window.PROFILE = {
     { k: "Degree", v: "B.Tech Computer Science and Engineering, 2025 to 2029" },
     { k: "College", v: "Madras Institute of Technology, Anna University" },
     { k: "Department", v: "Computer Technology" },
-    { k: "Now", v: "Second year, Semester IV" },
-    { k: "Roll number", v: "2025503597" }
+    { k: "Now", v: "Second year, Semester IV" }
   ],
 
   skills: [
