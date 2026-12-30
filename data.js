@@ -23,7 +23,7 @@ window.PROFILE = {
   work: [
     {
       title: "Salt Line",
-      text: "A borewell salinity calculator for coastal Chennai. You enter the ground level and the water level after the monsoon and in the dry season; it shows where the fresh water ends, how far the level can fall before salt reaches the pump, and how far to trust that answer.",
+      text: "A borewell salinity calculator for coastal Chennai. You enter the ground level and the water level after the monsoon and in the dry season; it estimates where the fresh water ends, how far the level can fall before salt reaches the pump, and how far to trust that answer.",
       shot: "shot-salt-line.jpg",
       built: "Built with AI assistance.",
       tech: "HTML, CSS, JavaScript",
@@ -76,7 +76,7 @@ window.PROFILE = {
     },
     {
       title: "Trace X",
-      text: "Reads a transaction graph and finds rings: circles of accounts that pass money around until it returns to where it started. Eight written checks score each ring, every account gets a role, and a takedown plan is built for a supervisor to sign off.",
+      text: "Reads a transaction graph and finds rings: circles of accounts that pass money around until it returns to where it started. Eight written checks score each ring, every account gets a role, and a takedown plan is built for a supervisor to sign off. It runs on synthetic data, not real accounts.",
       shot: "shot-trace-x.jpg",
       built: "Built with a team and AI assistance.",
       tech: "Python, FastAPI, NetworkX",
