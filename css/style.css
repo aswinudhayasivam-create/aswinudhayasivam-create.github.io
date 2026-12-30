@@ -78,6 +78,9 @@ section { scroll-margin-top: 84px; }
 .mini:hover { background: rgba(255,255,255,.16); transform: translateY(-1px); }
 .mini.solid { color: #000; border-color: #fff; background: linear-gradient(180deg, #fff, #c2c2c2 50%, #efefef); }
 
+.skillsNote { margin: 14px 0 0; font-size: 15.5px; line-height: 1.55; color: rgba(255,255,255,.74); }
+.shot { display: block; width: 100%; max-width: 540px; height: auto; margin: 16px 0 4px; border-radius: 14px;
+  border: 1px solid rgba(255,255,255,.3); box-shadow: 0 16px 34px rgba(0,0,0,.65); background: #111; }
 .also { margin: 18px 0 0; font-size: 15.5px; line-height: 1.6; color: rgba(255,255,255,.8); max-width: 74ch; }
 .also a { text-underline-offset: 4px; }
 .also.dim { color: rgba(255,255,255,.62); margin-top: 8px; }
