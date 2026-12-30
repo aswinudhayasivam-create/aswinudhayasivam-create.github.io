@@ -26,6 +26,7 @@
   /* Links */
   const gh = P.github ? 'https://github.com/' + encodeURIComponent(P.github) : '';
   for (const id of ['githubTop', 'githubBottom']) if (gh) $(id).href = gh;
+  if (P.resume) { for (const id of ['resumeTop', 'resumeBottom']) { const a = $(id); if (a) { a.href = P.resume; a.setAttribute('download', ''); } } }
   const li = web(P.linkedin || '');
   for (const id of ['linkedinTop', 'linkedinBottom']) { if (li) $(id).href = li; else $(id).remove(); }
 
@@ -50,6 +51,15 @@
       body.append(h);
       if (p.text) body.append(el('p', null, p.text));
       if (p.tech) body.append(el('p', 'tech', p.tech));
+      if (p.shot) {
+        const img = el('img', 'shot');
+        img.src = p.shot;
+        img.alt = p.title ? p.title + ', screenshot' : 'Screenshot';
+        img.width = 960;
+        img.height = 600;
+        img.decoding = 'async';
+        body.append(img);
+      }
       li2.append(body);
 
       const links = el('div', 'links');
@@ -103,6 +113,7 @@
   }
   fillList('education', P.education);
   fillList('skills', P.skills);
+  if (P.skillsNote) { $('skillsNote').textContent = P.skillsNote; } else { $('skillsNote').remove(); }
 
   /* Copy the email address */
   const copy = $('copyMail');
