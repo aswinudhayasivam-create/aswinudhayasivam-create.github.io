@@ -20,6 +20,8 @@ It is served by GitHub Pages at **https://aswinudhayasivam-create.github.io/**.
 - **Study:** edit `education` and `skills`.
 - **Photo:** put `photo.jpg` beside `index.html` and set `photo: "photo.jpg"` in `data.js`. The page shows it beside the opening line.
 - **Contact:** change `email`, `github` and `linkedin`.
+- **Resume:** the PDF sits beside `index.html` as `Aswin-Udhaya-Resume.pdf`, and `resume` in `data.js` points at it. Replace the file with the same name and the buttons follow.
+- **Screenshots:** each project has a `shot` line naming an image in the root folder (`shot-salt-line.jpg` and so on), and a `built` line saying whether it was built with AI assistance. Delete either line and that part simply does not appear.
 
 Anything written in `data.js` can be read by anyone who opens the site. Do not put a phone number, an address or anything private there.
 
