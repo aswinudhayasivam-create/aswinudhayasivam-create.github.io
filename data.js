@@ -65,7 +65,7 @@ window.PROFILE = {
     },
     {
       title: "Trace X",
-      text: "Reads a transaction graph and finds rings: circles of accounts that pass money around until it returns to where it started. Eight written checks score each ring, every account gets a role, and a takedown plan is built for a supervisor to sign off.",
+      text: "Reads a transaction graph and finds rings: circles of accounts that pass money around until it returns to where it started. Eight written checks score each ring, every account gets a role, and a takedown plan is built for a supervisor to sign off. Built with a team for Defy'27.",
       tech: "Python, FastAPI, NetworkX",
       links: [
         { label: "Live", href: "https://tracex-radar.onrender.com" },
