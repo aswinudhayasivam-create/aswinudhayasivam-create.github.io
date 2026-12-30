@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aswin Udhaya Sivam</title>
+<meta name="description" content="Aswin Udhaya Sivam, Computer Science and Engineering student at Madras Institute of Technology, Anna University, Chennai. Selected work, prizes and contact.">
+<meta property="og:title" content="Aswin Udhaya Sivam">
+<meta property="og:description" content="Computer Science and Engineering student at Madras Institute of Technology, Anna University, Chennai.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9'/%3E%3Cpath d='M7 25L16 6l9 19M11 18h10' fill='none' stroke='%23fff' stroke-width='3.4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,700;6..96,800&family=Courier+Prime:wght@400;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<canvas id="liquid" aria-hidden="true"></canvas>
+<div class="page">
+  <nav class="glass nav" aria-label="Sections">
+    <a href="#work">Work</a>
+    <a href="#record">Record</a>
+    <a href="#study">Study</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main id="main">
+    <header class="hero">
+      <p class="eyebrow" id="place"></p>
+      <h1 id="name">Aswin Udhaya Sivam</h1>
+      <p class="lede" id="lede"></p>
+      <div class="row">
+        <a class="btn chrome" href="#work">Selected work</a>
+        <a class="btn glass" id="githubTop" href="https://github.com/aswinudhayasivam-create">GitHub</a>
+        <a class="btn glass" id="linkedinTop" href="https://www.linkedin.com/in/aswin-udhaya-2465ab3b8/">LinkedIn</a>
+      </div>
+    </header>
+
+    <section id="work">
+      <div class="head">
+        <h2 class="label">Selected work</h2>
+        <span class="rule" aria-hidden="true"></span>
+        
+      </div>
+      <div class="glass card panel">
+        <ol id="workList"></ol>
+      </div>
+      <p class="also" id="also"></p>
+    </section>
+
+    <section id="record">
+      <div class="head">
+        <h2 class="label">Record</h2>
+        <span class="rule" aria-hidden="true"></span>
+        <span class="note">Published by the organisers</span>
+      </div>
+      <div class="grid three" id="recordList"></div>
+      <p class="also" id="recordNote"></p>
+      <p class="also dim" id="certificates"></p>
+    </section>
+
+    <section id="study">
+      <div class="head">
+        <h2 class="label">Study</h2>
+        <span class="rule" aria-hidden="true"></span>
+        
+      </div>
+      <div class="grid">
+        <section class="glass card">
+          <h3 class="cardTitle">Education</h3>
+          <dl id="education"></dl>
+        </section>
+        <section class="glass card">
+          <h3 class="cardTitle">Skills</h3>
+          <dl id="skills"></dl>
+        </section>
+      </div>
+    </section>
+
+    <section class="glass card contact" id="contact">
+      <h2 class="label">Contact</h2>
+      <p class="bigMail"><a id="mail" href="#"></a></p>
+      <div class="row">
+        <button type="button" class="btn chrome" id="copyMail">Copy email address</button>
+        <a class="btn glass" id="githubBottom" href="https://github.com/aswinudhayasivam-create">GitHub</a>
+        <a class="btn glass" id="linkedinBottom" href="https://www.linkedin.com/in/aswin-udhaya-2465ab3b8/">LinkedIn</a>
+        <span id="copied" role="status" class="copied"></span>
+      </div>
+    </section>
+
+    <footer>
+      <span id="footName">Aswin Udhaya Sivam</span>
+      <span id="footPlace">Chennai, India</span>
+    </footer>
+  </main>
+</div>
+<script src="data.js"></script>
+<script src="js/liquid.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
