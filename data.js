@@ -25,6 +25,7 @@ window.PROFILE = {
       title: "Salt Line",
       text: "A borewell salinity calculator for coastal Chennai. You enter the ground level and the water level after the monsoon and in the dry season; it shows where the fresh water ends, how far the level can fall before salt reaches the pump, and how far to trust that answer.",
       shot: "shot-salt-line.jpg",
+      built: "Built with AI assistance.",
       tech: "HTML, CSS, JavaScript",
       links: [
         { label: "Code", href: "https://github.com/aswinudhayasivam-create/saltline" },
@@ -35,6 +36,7 @@ window.PROFILE = {
       title: "MedBridge",
       text: "A medicine donation platform. Donors post surplus medicine, verified NGOs ask for it, and an administrator reviews each listing before it moves.",
       shot: "shot-medbridge.jpg",
+      built: "Built with AI assistance.",
       tech: "React, Spring Boot, MySQL",
       links: [
         { label: "Code", href: "https://github.com/aswinudhayasivam-create/MedBridge" }
@@ -44,6 +46,7 @@ window.PROFILE = {
       title: "Witness",
       text: "Photograph a student's handwritten working and Witness circles the lines that do not follow from the one above it, then shows the step that should be there.",
       shot: "shot-witness.jpg",
+      built: "Built with AI assistance.",
       tech: "JavaScript, Node.js, Gemini",
       links: [
         { label: "Live", href: "https://witness-aswinudhayasivam-create.vercel.app" },
@@ -54,6 +57,7 @@ window.PROFILE = {
       title: "Bill Rights",
       text: "Reads an itemised Indian hospital bill in the browser and audits it: charges repeated at the same amount, lines that do not multiply out, items billed inside a package rate, and charges above the NPPA ceiling. Then it drafts the dispute letter.",
       shot: "shot-bill-rights.jpg",
+      built: "Built with AI assistance.",
       tech: "JavaScript, tesseract.js",
       links: [
         { label: "Live", href: "https://billrights-rho.vercel.app" },
@@ -64,6 +68,7 @@ window.PROFILE = {
       title: "Affiant",
       text: "A check before publishing. Paste a draft and Affiant flags the lines that conflict with an approved brand base, quoting the clause each one breaks, and keeps a human reviewer as the final gate.",
       shot: "shot-affiant.jpg",
+      built: "Built with a team and AI assistance.",
       tech: "React, Node.js, Express, PostgreSQL",
       links: [
         { label: "Code", href: "https://github.com/aswinudhayasivam-create/affiant" }
@@ -73,6 +78,7 @@ window.PROFILE = {
       title: "Trace X",
       text: "Reads a transaction graph and finds rings: circles of accounts that pass money around until it returns to where it started. Eight written checks score each ring, every account gets a role, and a takedown plan is built for a supervisor to sign off.",
       shot: "shot-trace-x.jpg",
+      built: "Built with a team and AI assistance.",
       tech: "Python, FastAPI, NetworkX",
       links: [
         { label: "Live", href: "https://tracex-radar.onrender.com" },
