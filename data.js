@@ -15,6 +15,7 @@ window.PROFILE = {
   email: "2025503597@student.annauniv.edu",
   github: "aswinudhayasivam-create",      /* your GitHub user name */
   linkedin: "https://www.linkedin.com/in/aswin-udhaya-2465ab3b8/",
+  resume: "Aswin-Udhaya-Resume.pdf",   /* the PDF beside index.html */
   photo: "",                              /* for example "photo.jpg", after you put photo.jpg beside index.html */
 
   /* Selected work. The order here is the order on the page.
@@ -22,7 +23,8 @@ window.PROFILE = {
   work: [
     {
       title: "Salt Line",
-      text: "A borewell salinity calculator for coastal Chennai. Enter the ground level and the water level after the monsoon and in the dry season, and it shows where the fresh water ends, how far the level can fall before salt reaches the pump, and how much that answer is worth given how rough the inputs are.",
+      text: "A borewell salinity calculator for coastal Chennai. You enter the ground level and the water level after the monsoon and in the dry season; it shows where the fresh water ends, how far the level can fall before salt reaches the pump, and how far to trust that answer.",
+      shot: "shot-salt-line.jpg",
       tech: "HTML, CSS, JavaScript",
       links: [
         { label: "Code", href: "https://github.com/aswinudhayasivam-create/saltline" },
@@ -31,7 +33,8 @@ window.PROFILE = {
     },
     {
       title: "MedBridge",
-      text: "A medicine donation platform. Donors post surplus medicine, verified NGOs request it, and an administrator reviews every listing before it moves. Role-based sign-in, ownership checks and a review queue behind it.",
+      text: "A medicine donation platform. Donors post surplus medicine, verified NGOs ask for it, and an administrator reviews each listing before it moves.",
+      shot: "shot-medbridge.jpg",
       tech: "React, Spring Boot, MySQL",
       links: [
         { label: "Code", href: "https://github.com/aswinudhayasivam-create/MedBridge" }
@@ -39,7 +42,8 @@ window.PROFILE = {
     },
     {
       title: "Witness",
-      text: "Photograph a student's handwritten working and Witness circles the lines that do not follow from the one above it, then shows the step that should be there. The model reads the page; a checker written in code decides what is wrong, with 102 tests behind it.",
+      text: "Photograph a student's handwritten working and Witness circles the lines that do not follow from the one above it, then shows the step that should be there.",
+      shot: "shot-witness.jpg",
       tech: "JavaScript, Node.js, Gemini",
       links: [
         { label: "Live", href: "https://witness-aswinudhayasivam-create.vercel.app" },
@@ -49,6 +53,7 @@ window.PROFILE = {
     {
       title: "Bill Rights",
       text: "Reads an itemised Indian hospital bill in the browser and audits it: charges repeated at the same amount, lines that do not multiply out, items billed inside a package rate, and charges above the NPPA ceiling. Then it drafts the dispute letter.",
+      shot: "shot-bill-rights.jpg",
       tech: "JavaScript, tesseract.js",
       links: [
         { label: "Live", href: "https://billrights-rho.vercel.app" },
@@ -58,6 +63,7 @@ window.PROFILE = {
     {
       title: "Affiant",
       text: "A check before publishing. Paste a draft and Affiant flags the lines that conflict with an approved brand base, quoting the clause each one breaks, and keeps a human reviewer as the final gate.",
+      shot: "shot-affiant.jpg",
       tech: "React, Node.js, Express, PostgreSQL",
       links: [
         { label: "Code", href: "https://github.com/aswinudhayasivam-create/affiant" }
@@ -65,7 +71,8 @@ window.PROFILE = {
     },
     {
       title: "Trace X",
-      text: "Reads a transaction graph and finds rings: circles of accounts that pass money around until it returns to where it started. Eight written checks score each ring, every account gets a role, and a takedown plan is built for a supervisor to sign off. Built with a team for Defy'27.",
+      text: "Reads a transaction graph and finds rings: circles of accounts that pass money around until it returns to where it started. Eight written checks score each ring, every account gets a role, and a takedown plan is built for a supervisor to sign off.",
+      shot: "shot-trace-x.jpg",
       tech: "Python, FastAPI, NetworkX",
       links: [
         { label: "Live", href: "https://tracex-radar.onrender.com" },
@@ -102,14 +109,18 @@ window.PROFILE = {
 
   /* The two lines under the record cards. */
   recordNote: "22 hackathon entries filed in 2026, across Devpost, Unstop and StudentChakra.",
-  certificates: "Participation certificates, December 2026: Hackday (TrishulX), DoomForge (VIT Chennai), Agents that Act (StudentChakra).",
+  certificates: "",
 
   education: [
-    { k: "Degree", v: "B.Tech Computer Science and Engineering, 2025 to 2029" },
+    { k: "Degree", v: "B.Tech Computer Science and Engineering" },
+    { k: "Years", v: "2025 to 2029" },
     { k: "College", v: "Madras Institute of Technology, Anna University" },
-    { k: "Department", v: "Computer Technology" },
-    { k: "Now", v: "Second year, Semester IV" }
+    { k: "Now", v: "Second year, Semester IV" },
+    { k: "Department", v: "Computer Technology" }
   ],
+
+  /* One short line under the skills, in his own words. */
+  skillsNote: "I'm still learning these tools, and I build with AI help.",
 
   skills: [
     { k: "Languages", v: "C, C++, Java, Python, JavaScript, HTML, CSS" },
