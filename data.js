@@ -10,7 +10,7 @@ window.PROFILE = {
   place: "Chennai, India",
 
   /* The line under the name. Two sentences at most. */
-  lede: "Computer Science and Engineering student at Madras Institute of Technology, Anna University. I build small web tools that answer one question well.",
+  lede: "Second-year Computer Science and Engineering student at Madras Institute of Technology, Anna University. I build web tools that answer one question well.",
 
   email: "2025503597@student.annauniv.edu",
   github: "aswinudhayasivam-create",      /* your GitHub user name */
@@ -39,7 +39,7 @@ window.PROFILE = {
     },
     {
       title: "Witness",
-      text: "Photograph a student's handwritten working and Witness circles the lines that do not follow from the one above it, then shows the step that should be there. The model reads the page; a checker written in code decides what is wrong.",
+      text: "Photograph a student's handwritten working and Witness circles the lines that do not follow from the one above it, then shows the step that should be there. The model reads the page; a checker written in code decides what is wrong, with 102 tests behind it.",
       tech: "JavaScript, Node.js, Gemini",
       links: [
         { label: "Live", href: "https://witness-aswinudhayasivam-create.vercel.app" },
