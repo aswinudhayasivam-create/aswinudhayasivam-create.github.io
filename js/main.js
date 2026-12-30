@@ -51,6 +51,7 @@
       body.append(h);
       if (p.text) body.append(el('p', null, p.text));
       if (p.tech) body.append(el('p', 'tech', p.tech));
+      if (p.built) body.append(el('p', 'built', p.built));
       if (p.shot) {
         const img = el('img', 'shot');
         img.src = p.shot;
