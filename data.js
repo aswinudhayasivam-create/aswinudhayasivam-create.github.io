@@ -34,12 +34,13 @@ window.PROFILE = {
     },
     {
       title: "MedBridge",
-      text: "A medicine donation platform. Donors post surplus medicine, verified NGOs ask for it, and an administrator reviews each listing before it moves.",
+      text: "A medicine donation platform: donors post surplus medicine, verified NGOs ask for it, and an administrator reviews each listing before it moves. It was hosted for a review period in November; it is not deployed now, so there is no live demo - the links go to the code.",
       shot: "shot-medbridge.jpg",
       built: "Built with AI assistance.",
       tech: "React, Spring Boot, MySQL",
       links: [
-        { label: "Code", href: "https://github.com/aswinudhayasivam-create/MedBridge" }
+        { label: "Code", href: "https://github.com/aswinudhayasivam-create/MedBridge" },
+        { label: "Full build", href: "https://github.com/aswinudhayasivam-create/MedBridge/tree/feature/tidb-hosted-review" }
       ]
     },
     {
@@ -62,16 +63,6 @@ window.PROFILE = {
       links: [
         { label: "Live", href: "https://billrights-rho.vercel.app" },
         { label: "Code", href: "https://github.com/aswinudhayasivam-create/bill-rights" }
-      ]
-    },
-    {
-      title: "Affiant",
-      text: "A check before publishing. Paste a draft and Affiant flags the lines that conflict with an approved brand base, quoting the clause each one breaks, and keeps a human reviewer as the final gate.",
-      shot: "shot-affiant.jpg",
-      built: "Built with a team and AI assistance.",
-      tech: "React, Node.js, Express, PostgreSQL",
-      links: [
-        { label: "Code", href: "https://github.com/aswinudhayasivam-create/affiant" }
       ]
     },
     {
