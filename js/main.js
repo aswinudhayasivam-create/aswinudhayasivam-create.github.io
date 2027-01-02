@@ -15,6 +15,8 @@
   if (P.name) { $('name').textContent = P.name; document.title = P.name; $('footName').textContent = P.name; }
   if (P.place) { $('place').textContent = P.place; $('footPlace').textContent = P.place; }
   if (P.lede) $('lede').textContent = P.lede;
+  const av = $('avail');
+  if (av) { if (P.available) av.textContent = P.available; else av.remove(); }
   if (P.photo) {
     const img = el('img', 'portrait');
     img.alt = P.name || '';
