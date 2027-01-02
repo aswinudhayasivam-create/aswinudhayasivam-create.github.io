@@ -36,6 +36,7 @@ p { margin: 0 0 14px; }
 .hero { min-height: min(80vh, 760px); display: flex; flex-direction: column; justify-content: flex-end; gap: 22px; padding: 64px 0 56px; }
 .eyebrow { margin: 0; font: 700 13px/1 "Courier Prime", monospace; letter-spacing: .22em; text-transform: uppercase; color: #d8d8d8; text-shadow: 0 0 6px #000, 0 1px 10px #000; }
 .lede { margin: 0; max-width: 56ch; font-size: clamp(17px, 1.7vw, 20px); font-weight: 700; line-height: 1.5; text-shadow: 0 0 6px #000, 0 1px 10px #000, 0 2px 24px #000, 0 0 40px rgba(0,0,0,.9); }
+.avail { margin: 0; font: 700 15.5px/1.45 "Courier Prime", monospace; letter-spacing: .02em; color: rgba(255,255,255,.9); text-shadow: 0 0 6px #000, 0 1px 10px #000; }
 .hero .row { margin-top: 6px; }
 
 .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 4px 24px 0; border-radius: 999px; cursor: pointer;
@@ -149,6 +150,6 @@ footer { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wr
   #liquid, .nav, .btn, .mini, #copyMail { display: none; }
   body, h1, h2, h3 { color: #000; text-shadow: none !important; }
   .glass { background: none; border: 1px solid #000; box-shadow: none; }
-  .hero { min-height: 0; padding: 0 0 16px; } .lede, dt, .note, .also { color: #000; text-shadow: none; }
+  .hero { min-height: 0; padding: 0 0 16px; } .lede, .avail, dt, .note, .also { color: #000; text-shadow: none; }
   .page { max-width: none; }
 }
