@@ -10,9 +10,12 @@ window.PROFILE = {
   place: "Chennai, India",
 
   /* The line under the name. Two sentences at most. */
-  lede: "Second-year Computer Science and Engineering student at Madras Institute of Technology, Anna University. I build web tools that answer one question well.",
+  lede: "Second-year B.Tech Computer Science student at Madras Institute of Technology, Chennai. I build and ship full-stack and AI projects.",
 
-  email: "2025503597@student.annauniv.edu",
+  /* The line under that one: what he is open to right now. */
+  available: "Open to internships and part-time work.",
+
+  email: "aswin.udhaya.sivam@gmail.com",
   github: "aswinudhayasivam-create",      /* your GitHub user name */
   linkedin: "https://www.linkedin.com/in/aswin-udhaya-2465ab3b8/",
   resume: "Aswin-Udhaya-Resume.pdf",   /* the PDF beside index.html */
